@@ -1,0 +1,108 @@
+body{
+	margin: 0;
+	font-family: Arial, Sans-serif;
+}
+.navbar{
+	background-color: #707070;
+	padding:15px;
+	display:flex;
+	align-items:center;
+	justify-content:space-between;
+	padding: 15px 30px;
+}
+.navbar .logo img{
+	height:40px;
+}
+.nav-links{
+	display:flex;
+	gap:20px;
+}
+.nav-links a{
+	color:white;
+	text-decoration:none;
+	font-size:18px;
+}
+.nav-links a i{
+	margin-left:5px;
+	margin-right:5px;
+}
+.hero{
+	position: relative;
+	text-align: center;
+	color: white;
+}
+.hero video{
+	width:100%;
+	height:auto;
+}
+.hero-content{
+	position:absolute;
+	top:50%;
+	left:50%;
+	transform:translate(-50%, -50%);
+}
+.btn{
+	background-color:#4285F4;
+	color:white;
+	border:none;
+	border-radius:15px;
+	padding:10px 20px;
+	cursor:pointer;
+	margin:10px;
+	font-size:16px;
+}
+.advert-section{
+	display:flex;
+	flex-wrap:wrap;
+	justify-content:space-around;
+	padding:50px;
+	text-align:center;
+}
+.advert-box{
+	width:30%; 
+	background-color:#f9f9f9;
+	padding:5px;
+	margin:5px;
+	border-radius:9px;
+}
+.advert-box i{
+	font-size:3rem;
+	color:black;
+}
+.footer{
+	background-color:#f1f1f1;
+	text-align:center;
+	padding:20px;
+}
+.page-content{
+	margin:auto;
+	max-width:800px;
+	padding:60px 30px;
+	text-align:center;
+}
+.page-content h1{
+	font-size:36px;
+	color:#333;
+	margin-bottom:20px;
+}
+.page-content p{
+	font-size:18px;
+	color:#333;
+	line-height:1.6;
+}
+.contact-form{
+	margin-top:30px;
+	display:flex;
+	flex-direction:column;
+	gap:15px;
+	align-items:center;
+}
+.contact-form input,
+.contact-form textarea {
+	width:100%;
+	max-width:500px;
+	padding:12px;
+	border:1px solid #ccc;
+	border-radius:8px;
+	font-size:16px;
+}

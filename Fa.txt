@@ -1,0 +1,49 @@
+### 🔹 `fa` — (Old or Generic Prefix)
+- Was used in **Font Awesome 4** (older version).
+- Example: `<i class="fa fa-home"></i>`
+- Still works in some setups but **not recommended** with Font Awesome 5+.
+
+---
+
+### 🔹 `fas` — **Font Awesome Solid**
+- Stands for **Font Awesome Solid**.
+- Used for bold, filled icons.
+- Example:  
+  ```html
+  <i class="fas fa-user"></i> <!-- A solid user icon -->
+  ```
+
+---
+
+### 🔹 `far` — **Font Awesome Regular**
+- Used for **outline-style** icons (thinner, lighter).
+- Not all icons are available in this style.
+- Example:  
+  ```html
+  <i class="far fa-user"></i> <!-- Outline version of user icon -->
+  ```
+
+---
+
+### 🔹 `fab` — **Font Awesome Brands**
+- Stands for **Font Awesome Brands**.
+- Used for **logos** of companies, apps, platforms, etc.
+- Example:
+  ```html
+  <i class="fab fa-facebook"></i>
+  <i class="fab fa-google"></i>
+  <i class="fab fa-github"></i>
+  ```
+
+---
+
+### Summary Table:
+
+| Prefix | Meaning              | Use Case                             |
+|--------|----------------------|--------------------------------------|
+| `fa`   | Legacy (v4)          | Not for modern usage (avoid)         |
+| `fas`  | Solid                | Default filled/bold icons            |
+| `far`  | Regular              | Outlined version of some icons       |
+| `fab`  | Brands               | Logos (e.g., Google, Facebook, etc.) |
+
+---
